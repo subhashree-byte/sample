@@ -55,4 +55,15 @@ body{
     margin-left: 4rem;
     font-weight: 500;
     transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
 } 
+.navbar a:hover,
+.navbar a:active{
+    color: var(--main-color);
+    border-bottom: 3px soliid var(--main-color);
+}
+#mainn-icon{
+    font-size: 36rem;
+    color: var(--main-color);
+    display: none;
+}
